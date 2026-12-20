@@ -1,7 +1,7 @@
 namespace iot_home;
 
 import std;
-import .internal.core;
+import .internal.iot_home_core;
 
 struct HomeEntity {
     entity_id:   i64 = 1,
@@ -24,7 +24,7 @@ fn home_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn publish_state(ent: HomeEntity&, event_seq: i64, new_state: i64) -> PublishOutcome {
-    if !core::valid_entity(ent.entity_id) {
+    if !iot_home_core::valid_entity(ent.entity_id) {
         return PublishOutcome { ok: false, rc: 1, .. };
     }
     if event_seq <= ent.last_seq {

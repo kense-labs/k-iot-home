@@ -1,4 +1,4 @@
-namespace core;
+namespace iot_home_core;
 
 import std;
 
