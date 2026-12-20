@@ -1,0 +1,8 @@
+{
+  "scope": "家庭自动化实体状态幂等发布器，按事件序号严格去重确保断线重放已确认事件绝不重复累加状态变更计数。",
+  "domain": "实体 ID、事件序号重放/推进与状态值共 16 组家庭事件发布验证。",
+  "mutant": [
+    "    if event_seq <= ent.last_seq {",
+    "    if event_seq < ent.last_seq {"
+  ]
+}
