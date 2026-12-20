@@ -1,6 +1,6 @@
 # k-iot-home
 
-K1865 · 家庭自动化事件 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1865 · 家庭自动化事件 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 家庭自动化实体状态幂等发布器，按事件序号严格去重确保断线重放已确认事件绝不重复累加状态变更计数。
 
@@ -11,7 +11,7 @@ K1865 · 家庭自动化事件 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import iot_home;`：
 
 ```sh
-k add kense-labs/k-iot-home --version "^0.1.0"
+k add kense-labs/k-iot-home --version "^0.1.1"
 k lock
 k audit
 ```
