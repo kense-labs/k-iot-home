@@ -17,13 +17,13 @@ struct PublishOutcome {
     state_val:     i64  = 0,
 }
 
-fn home_diagnostic(rc: i64) -> const u8[:] {
+inline fn home_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_entity_id"; }
     return "replayed_event_ignored";
 }
 
-fn publish_state(ent: HomeEntity&, event_seq: i64, new_state: i64) -> PublishOutcome {
+inline fn publish_state(ent: HomeEntity&, event_seq: i64, new_state: i64) -> PublishOutcome {
     if !iot_home_core::valid_entity(ent.entity_id) {
         return PublishOutcome { ok: false, rc: 1, .. };
     }
